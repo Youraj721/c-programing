@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main(){
+	int num,sum=0,rem,i;
+	
+	printf("enter the value : ");
+	scanf("%d",&num);
+	
+	for(i=0;i<=num;i++){
+		rem=num%10;
+		sum+=rem;
+		num=num/10;
+	}
+printf("result : %d",sum);
+
+return 0;
+}
