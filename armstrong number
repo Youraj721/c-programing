@@ -1,0 +1,34 @@
+#include<stdio.h>
+int main(){
+	
+	int num,original,out,count=0,digit=0,cub,i,sum=0;
+	
+	printf("enter the value :");
+	scanf("%d",&num);
+	original=num;
+	out=num;
+	
+	for(;out>0;out/=10){
+		count++;
+	}
+	
+for (;num>0;num=num/10){
+		digit=num%10;
+		cub=1;
+		for(i=0;i<count;i++){
+			cub*=digit;
+		}
+		sum+=cub;
+	}
+	
+	if(original==sum){
+		printf("%d is armstrong number",original);
+	}else{
+		printf("%d is not an armstront number",original);
+	}
+	
+	
+	
+	
+	return 0;
+}
