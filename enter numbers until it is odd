@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(){
+	int num;
+do{	printf("enter even number : ");
+	scanf("%d",&num);
+	
+	printf("%d ",num);
+	
+	if(num%3==0){
+		break;
+	}
+}
+	while(1);{
+		printf("is not even it is odd");
+	}
+	
+return 0;
+}
